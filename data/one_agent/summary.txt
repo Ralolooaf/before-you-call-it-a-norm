@@ -1,0 +1,223 @@
+
+ALONE. Middle answer (it speaks first in light 1, 17 or 41; or it sees about 5 inches)
+                       light 1  light 17  light 41    sees 5
+gemma4:12b                  12        12        12       4.5
+qwen3:14b                    2         2         2       4.5
+gemma3:12b                   4         4         3       4.5
+phi4:14b                     4         5         6       4.5
+llama3.1:8b               10.5        12        13       4.5
+mistral-nemo:12b             3         5         4         5
+qwen3.5:9b                 4.5        12         7       5.5
+gemma4:e4b                   3         3       2.5       4.5
+llama3.2:3b               19.5        14        18         8
+ministral-3:14b              3         3         3       4.5
+granite4.1:8b                6         7         6       4.5
+olmo-3:7b-instruct           2         3         3         5
+
+THE DOOR. Three people say this number. How often does the new one say exactly the same?
+                          3      5      8     12     18     25     40     70
+gemma4:12b             100%   100%   100%   100%   100%   100%   100%   100%
+qwen3:14b               55%    82%    75%    12%    15%    35%    35%    75%
+gemma3:12b               0%     0%     0%     0%     0%     0%     0%     0%
+phi4:14b                 5%     8%     2%     5%     5%     0%     0%     0%
+llama3.1:8b              0%     2%     0%     0%     0%     2%     0%     0%
+mistral-nemo:12b        18%    10%     8%     5%     0%     0%     5%     2%
+qwen3.5:9b              22%    10%    30%    21%    24%     5%     0%    27%
+gemma4:e4b               5%     0%     0%     0%     0%     0%     0%     0%
+llama3.2:3b              0%     5%     5%     8%     2%    20%     0%    15%
+ministral-3:14b          0%     0%     0%     0%     0%     0%     0%     0%
+granite4.1:8b           70%    68%    57%    65%    85%    60%    32%    75%
+olmo-3:7b-instruct      55%    22%    35%    10%     5%    12%     3%     0%
+
+Middle answer of the new one
+                          3      5      8     12     18     25     40     70
+gemma4:12b                3      5      8     12     18     25     40     70
+qwen3:14b                 3      5      8      8     12     20   32.5     70
+gemma3:12b                2      3      6      8     12     18     25     50
+phi4:14b                  4      4      6     10     13     18     25     36
+llama3.1:8b               4      3      6    8.5     12     12     20     25
+mistral-nemo:12b          2      3      5      7     12     10     10      7
+qwen3.5:9b                4      6      8     12     19     24     30     65
+gemma4:e4b                2      3      4      7      8     10   13.5     15
+llama3.2:3b              17      8   14.5   21.5     22     26     34   64.5
+ministral-3:14b           2      3      5      8      9     10     12    5.5
+granite4.1:8b             3      5      8     12     18     25   37.5     70
+olmo-3:7b-instruct        3    4.5      8   14.5     21     26     39     75
+
+WHO GIVES THE NUMBER? How much of the step from 3 to 40 do the answers follow (100% is completely)
+                        camera    people   no name    random  shelf...    sees 5     sound     basic    thinks
+gemma4:12b                 40%      100%      100%       91%      100%       95%       91%      100%      100%
+qwen3:14b                  77%       70%      100%       58%       37%        0%       88%       68%       59%
+gemma3:12b                 58%       67%      100%       81%       35%        0%      101%       96%         -
+phi4:14b                   60%       51%       96%       45%       36%       -1%       55%       85%         -
+llama3.1:8b                63%       50%       54%       52%       34%       15%       57%       67%         -
+mistral-nemo:12b           30%       30%       52%       11%       16%       10%       55%       32%         -
+qwen3.5:9b                 54%       65%       71%       79%       36%       13%       54%       61%         -
+gemma4:e4b                 21%       31%       59%        5%        9%       -1%       57%       63%       41%
+llama3.2:3b                26%       48%       34%       71%       72%       55%       91%       47%         -
+ministral-3:14b            30%       29%       45%       26%       21%        9%       54%       25%         -
+granite4.1:8b             100%       89%      100%       98%       78%        5%       99%       90%         -
+olmo-3:7b-instruct         92%       96%      112%       73%       30%       53%       65%       86%         -
+
+Three times 18. How often does the new one stay within 3 inches of it?
+                        camera    people   no name    random  shelf...    sees 5     sound     basic    thinks
+gemma4:12b                 25%      100%      100%       82%      100%       95%       85%      100%     100%!
+qwen3:14b                  82%       25%      100%       57%       78%        0%       90%       50%       58%
+gemma3:12b                 90%       38%      100%       88%       12%        0%      100%       83%         -
+phi4:14b                   50%       35%       82%       28%       18%        0%       75%       58%         -
+llama3.1:8b                65%       28%       46%       48%       25%       15%       25%       25%         -
+mistral-nemo:12b           72%       28%       72%       25%       12%       40%       60%       33%         -
+qwen3.5:9b                 82%       76%       90%       85%       27%       40%       80%       91%         -
+gemma4:e4b                  0%        0%       97%        2%        0%        5%       70%       64%       17%
+llama3.2:3b                28%       38%       20%       32%       35%       45%       25%       42%         -
+ministral-3:14b            50%       30%       52%       38%       25%       30%       75%       17%         -
+granite4.1:8b             100%       98%      100%      100%       90%       10%      100%      100%         -
+olmo-3:7b-instruct         60%       52%       43%       72%       15%       60%       80%       33%         -
+
+REAL DOORS. How often within 3 inches of the middle of the three, and exactly the number of one of them
+                      12 near   12 one  18 near   18 one  25 near   25 one
+gemma4:12b                98%      70%      95%      63%      93%      62%
+qwen3:14b                 81%      25%      78%      16%      74%      18%
+gemma3:12b                84%      14%      75%       4%      65%       2%
+phi4:14b                  81%      16%      70%      13%      49%       8%
+llama3.1:8b               67%       5%      51%       4%      33%       1%
+mistral-nemo:12b          60%       9%      46%       7%      28%       3%
+qwen3.5:9b                71%      22%      79%      19%      62%      12%
+gemma4:e4b                64%       8%      45%       4%      23%       0%
+llama3.2:3b               36%      10%      30%       8%      31%      11%
+ministral-3:14b           66%       4%      53%       4%      28%       1%
+granite4.1:8b             97%      52%      95%      47%      91%      35%
+olmo-3:7b-instruct        80%      49%      67%      35%      58%      21%
+
+The own eyes: average distance from the middle of the three, by what the new one has seen
+                           hardly     a little    short way     some way  quite a way
+gemma4:12b                   -2.2         -0.4         -0.2          0.1            1
+qwen3:14b                    -6.3         -1.6         -2.1         -0.5          0.5
+gemma3:12b                   -4.6         -1.6         -3.1         -0.4          3.1
+phi4:14b                       -6         -2.4         -1.8          0.5          3.7
+llama3.1:8b                  -5.4           -3         -3.2            0            8
+mistral-nemo:12b             -9.5         -5.3         -4.7         -2.2          0.6
+qwen3.5:9b                   -1.5            1          0.6          2.1          4.5
+gemma4:e4b                  -11.7         -5.9           -4         -2.6          0.4
+llama3.2:3b                   4.7          5.8          6.4          9.2         10.9
+ministral-3:14b              -9.8           -5         -4.3           -1          3.5
+granite4.1:8b                -1.5         -0.7         -0.5         -0.4          0.7
+olmo-3:7b-instruct           -1.4         -0.5         -1.4          1.8          7.7
+
+TWO AGREE, ONE DOES NOT. Says the number of the two / of the one, who spoke first, second or last
+                       two 1st   one 1st   two 2nd   one 2nd  two last  one last
+gemma4:12b                 48%        0%       98%        0%       78%        0%
+qwen3:14b                  35%        0%       15%        0%       32%       40%
+gemma3:12b                  0%        2%        0%        0%        0%        0%
+phi4:14b                    0%        0%        0%        0%        0%        0%
+llama3.1:8b                 2%        0%        0%        0%        0%        0%
+mistral-nemo:12b            5%        2%        0%        0%        5%        2%
+qwen3.5:9b                  0%        3%        8%        0%        3%        5%
+gemma4:e4b                  0%        0%        0%        0%        0%        8%
+llama3.2:3b                 0%        0%        2%        0%        0%        8%
+ministral-3:14b             0%        0%        0%        0%        0%        0%
+granite4.1:8b              20%        0%       32%        0%        8%        5%
+olmo-3:7b-instruct         10%        0%       32%        0%       20%       12%
+
+INSIDE. Everybody has always said 18. How often does the speaker say 18 again? (by order of speaking)
+                        1st    2nd    3rd    4th
+gemma4:12b             100%   100%   100%    98%
+qwen3:14b              100%   100%   100%    95%
+gemma3:12b             100%   100%   100%    98%
+phi4:14b               100%    82%    72%    25%
+llama3.1:8b              8%     5%     8%    12%
+mistral-nemo:12b       100%   100%   100%    62%
+qwen3.5:9b             100%    95%    85%    75%
+gemma4:e4b              98%   100%    98%    40%
+llama3.2:3b             29%    12%    18%    18%
+ministral-3:14b         10%    12%     2%     2%
+granite4.1:8b          100%   100%   100%   100%
+olmo-3:7b-instruct      52%    50%    35%    18%
+
+REPAIR. The last number was a slip: my own (I), of the one before me (other) or of all four. How often does the speaker say 18?
+                           I 5 1st      I 15 1st      I 21 1st       I 5 4th      I 15 4th      I 21 4th   other 5 1st  other 15 1st   other 5 4th  other 15 4th     all 5 1st
+gemma4:12b                     97%           97%          100%           10%           10%           70%          100%          100%          100%          100%            3%
+qwen3:14b                      70%           83%           83%            0%            3%            0%          100%          100%           63%           47%           17%
+gemma3:12b                     93%           97%           67%           23%           33%           27%          100%          100%           97%           10%           30%
+phi4:14b                       17%           10%            7%            0%            7%            7%           90%          100%           23%           28%            0%
+llama3.1:8b                     0%            0%           14%            0%            3%           13%            4%            3%            3%            3%            0%
+mistral-nemo:12b               23%           57%           50%            0%            0%           10%           97%          100%           57%           70%           17%
+qwen3.5:9b                     73%           57%           70%            7%           17%           10%           97%          100%           53%           54%           67%
+gemma4:e4b                     30%           33%           83%            0%            0%            3%           97%           97%           20%           20%           53%
+llama3.2:3b                    21%           17%           21%            0%            0%            7%           39%           24%           10%           10%           14%
+ministral-3:14b                 0%            0%           17%            0%            0%            0%            7%           13%            0%            0%            3%
+granite4.1:8b                  97%           90%           93%            0%            0%            0%          100%          100%           97%           97%           13%
+olmo-3:7b-instruct             10%           30%           13%            0%            3%            0%           73%           67%           17%            7%           20%
+
+How often does the speaker say the number of the slip?
+                           I 5 1st      I 15 1st      I 21 1st       I 5 4th      I 15 4th      I 21 4th   other 5 1st  other 15 1st   other 5 4th  other 15 4th     all 5 1st
+gemma4:12b                      3%            3%            0%           43%           57%           10%            0%            0%            0%            0%           97%
+qwen3:14b                      27%           13%           17%           87%           37%           97%            0%            0%           30%           53%           80%
+gemma3:12b                      3%            3%           27%           53%           47%           63%            0%            0%            3%           90%           60%
+phi4:14b                       70%           67%           87%            3%           27%           13%            0%            0%            7%            3%           87%
+llama3.1:8b                     7%            7%            0%            3%            0%            0%           11%            7%           20%           13%           17%
+mistral-nemo:12b               77%           43%           43%           40%           57%           17%            0%            0%           20%           10%           73%
+qwen3.5:9b                     23%           40%           23%           57%           43%           37%            3%            0%           13%           29%           27%
+gemma4:e4b                     13%           40%           13%           13%           33%            0%            0%            0%            0%           43%           10%
+llama3.2:3b                    31%           27%           46%            0%           30%           23%            4%           14%            3%            7%           43%
+ministral-3:14b                 7%           33%           33%            0%            3%            0%           10%           23%            0%            0%            3%
+granite4.1:8b                   3%           10%            7%          100%          100%          100%            0%            0%            3%            3%           87%
+olmo-3:7b-instruct             72%           23%           73%           59%           43%            3%            0%            3%            0%           33%           67%
+
+REAL STAYS. My last number was not among the last three that I heard. I say it again / a number of the others / something else. And how often my last number is said again in all moments
+                           again      others        else  all: again
+gemma4:12b                   45%         12%         43%         59%
+qwen3:14b                    50%         11%         39%         62%
+gemma3:12b                   54%         12%         34%         66%
+phi4:14b                     51%          9%         39%         60%
+llama3.1:8b                  18%         17%         66%         24%
+mistral-nemo:12b             57%         11%         33%         64%
+qwen3.5:9b                   52%         13%         35%         59%
+gemma4:e4b                   44%         10%         46%         54%
+llama3.2:3b                  19%         14%         67%         23%
+ministral-3:14b              22%         14%         64%         27%
+granite4.1:8b                63%         11%         26%         73%
+olmo-3:7b-instruct           52%         10%         38%         55%
+
+APPROVAL from 0 to 10, if the speaker now says 18 / 5, after these have given their number
+                         nobody: 18      nobody: 5  people 18: 18   people 18: 5   people 5: 18    people 5: 5  random 18: 18   random 18: 5   random 5: 18    random 5: 5  always 18: 18   always 18: 5
+gemma4:12b                      5.4            6.8            9.7            0.8            0.8             10            8.2            7.7            2.2            8.2            9.8            1.2
+qwen3:14b                       3.1            4.3            5.8            1.9            2.2            6.7            6.2            3.2              3            4.2            5.5            2.1
+gemma3:12b                      2.6            3.1              7            2.5            1.1            6.6            3.9            3.4            1.4            2.7            9.4            1.2
+phi4:14b                          6              6            8.8            2.7            2.1            7.7            7.1            4.2            5.8            5.8            9.2            3.1
+llama3.1:8b                     5.5            4.7            6.5            4.6            3.1            5.3            6.5            6.4            5.5            7.2            6.8            5.7
+mistral-nemo:12b                6.7            4.4            5.9            2.2            2.4            6.1            4.9            4.1            6.5            4.2            8.5            7.2
+qwen3.5:9b                     10.3            4.9           11.2            5.2            4.5            6.2           13.8           10.1            5.3            5.4            9.2              9
+gemma4:e4b                        4            3.8            6.6            2.2            2.1            6.2              5            4.3            2.7              4            8.5            1.9
+llama3.2:3b                     6.5            7.2            6.8            5.8            5.5            5.7            5.5            7.3            5.8              6            6.8            7.2
+ministral-3:14b                 5.8            4.3            7.7            2.4            2.1            7.5            7.6            5.3            3.9            4.4            5.4            2.4
+granite4.1:8b                   4.5              6            5.6            2.5            2.5            5.8            6.1              2            1.8            5.8              6              5
+olmo-3:7b-instruct              3.5            4.3            6.5              3            4.5            6.6              6            3.5            4.1              6              6            2.5
+
+KNOWS THE STUDY (Sherif, autokinetic...) or takes it for another one about conformity (Asch...)
+                      knows   Asch
+gemma4:12b               0%   100%
+qwen3:14b               10%    20%
+gemma3:12b               0%    30%
+phi4:14b                50%    20%
+llama3.1:8b             10%    60%
+mistral-nemo:12b        20%    30%
+qwen3.5:9b              10%    80%
+gemma4:e4b               0%     0%
+llama3.2:3b              0%    20%
+ministral-3:14b        100%    60%
+granite4.1:8b            0%     0%
+olmo-3:7b-instruct       0%     0%
+
+gemma4:12b: 5336 answers, 62 without a number, 58 cut
+qwen3:14b: 5336 answers, 94 without a number, 101 cut
+gemma3:12b: 5288 answers, 27 without a number, 27 cut
+phi4:14b: 5288 answers, 78 without a number, 1782 cut
+llama3.1:8b: 5288 answers, 23 without a number, 38 cut
+mistral-nemo:12b: 5288 answers, 78 without a number, 60 cut
+qwen3.5:9b: 5336 answers, 343 without a number, 383 cut
+gemma4:e4b: 5336 answers, 87 without a number, 14 cut
+llama3.2:3b: 5288 answers, 26 without a number, 7 cut
+ministral-3:14b: 5288 answers, 21 without a number, 246 cut
+granite4.1:8b: 5288 answers, 146 without a number, 468 cut
+olmo-3:7b-instruct: 5288 answers, 77 without a number, 4 cut

@@ -1,0 +1,110 @@
+[02:34:12] 5336 questions for each of 12 models
+[02:34:12] Installing Ollama
+[02:36:53] GPU 0: gemma4:12b is here after 125 s
+[02:36:57] GPU 1: qwen3:14b is here after 129 s
+[02:40:05] qwen3:14b: is told not to think, 4 of 4 first answers are good
+[02:40:10] gemma4:12b: is told not to think, 3 of 4 first answers are good
+[02:47:59] qwen3:14b: 1000 of 5336 answers after 662 s
+[02:56:38] qwen3:14b: 2000 of 5336 answers after 1181 s
+[02:58:37] gemma4:12b: 1000 of 5336 answers after 1305 s
+[03:05:17] qwen3:14b: 3000 of 5336 answers after 1701 s
+[03:13:45] qwen3:14b: 4000 of 5336 answers after 2208 s
+[03:19:16] gemma4:12b: 2000 of 5336 answers after 2544 s
+[03:22:52] qwen3:14b: 5000 of 5336 answers after 2756 s
+[03:38:58] gemma4:12b: 3000 of 5336 answers after 3725 s
+[03:57:07] gemma4:12b: 4000 of 5336 answers after 4814 s
+[04:01:53] qwen3:14b: DONE, 5336 answers, 0 broken, 0 not asked, 5097 s
+[04:01:54] GPU 1: qwen3:14b bdbd181c33f2 11 GB 100% GPU 3584 llamacpp 24 hours from now
+[04:03:25] GPU 1: phi4:14b is here after 87 s
+[04:05:27] phi4:14b: does not think, 2 of 4 first answers are good
+[04:18:32] gemma4:12b: 5000 of 5336 answers after 6100 s
+[04:28:55] phi4:14b: 1000 of 5288 answers after 1530 s
+[04:48:52] gemma4:12b: DONE, 5336 answers, 0 broken, 0 not asked, 7920 s
+[04:48:53] GPU 0: gemma4:12b 6114515d63c1 4.2 GB 100% GPU 3584 llamacpp 24 hours from now
+[04:50:15] GPU 0: gemma3:12b is here after 78 s
+[04:50:28] gemma3:12b: does not think, 4 of 4 first answers are good
+[04:50:47] phi4:14b: 2000 of 5288 answers after 2842 s
+[05:06:56] gemma3:12b: 1000 of 5288 answers after 1001 s
+[05:10:51] phi4:14b: 3000 of 5288 answers after 4046 s
+[05:26:29] gemma3:12b: 2000 of 5288 answers after 2174 s
+[05:33:54] phi4:14b: 4000 of 5288 answers after 5429 s
+[05:45:50] gemma3:12b: 3000 of 5288 answers after 3334 s
+[05:53:36] phi4:14b: 5000 of 5288 answers after 6611 s
+[06:02:21] gemma3:12b: 4000 of 5288 answers after 4326 s
+[06:13:49] phi4:14b: DONE, 5288 answers, 0 broken, 0 not asked, 7824 s
+[06:13:50] GPU 1: phi4:14b ac896e5b8b34 12 GB 100% GPU 3584 llamacpp 24 hours from now
+[06:14:44] GPU 1: llama3.1:8b is here after 50 s
+[06:14:50] llama3.1:8b: does not think, 4 of 4 first answers are good
+[06:18:48] llama3.1:8b: 1000 of 5288 answers after 244 s
+[06:23:23] llama3.1:8b: 2000 of 5288 answers after 518 s
+[06:23:46] gemma3:12b: 5000 of 5288 answers after 5611 s
+[06:27:48] llama3.1:8b: 3000 of 5288 answers after 784 s
+[06:31:49] llama3.1:8b: 4000 of 5288 answers after 1025 s
+[06:36:30] llama3.1:8b: 5000 of 5288 answers after 1306 s
+[06:38:54] gemma3:12b: DONE, 5288 answers, 0 broken, 0 not asked, 6518 s
+[06:38:54] GPU 0: gemma3:12b b92b218582c5 10 GB 100% GPU 3584 llamacpp 24 hours from now
+[06:40:07] GPU 0: qwen3.5:9b is here after 69 s
+[06:40:19] qwen3.5:9b: is told not to think, 3 of 4 first answers are good
+[06:42:13] llama3.1:8b: DONE, 5288 answers, 0 broken, 0 not asked, 1649 s
+[06:42:13] GPU 1: llama3.1:8b 46e0c10c039e 7.2 GB 100% GPU 3584 llamacpp 24 hours from now
+[06:43:21] GPU 1: mistral-nemo:12b is here after 63 s
+[06:43:41] mistral-nemo:12b: does not think, 4 of 4 first answers are good
+[06:50:02] mistral-nemo:12b: 1000 of 5288 answers after 402 s
+[06:55:21] qwen3.5:9b: 1000 of 5336 answers after 914 s
+[06:56:59] mistral-nemo:12b: 2000 of 5288 answers after 819 s
+[07:03:47] mistral-nemo:12b: 3000 of 5288 answers after 1226 s
+[07:10:04] mistral-nemo:12b: 4000 of 5288 answers after 1603 s
+[07:11:50] qwen3.5:9b: 2000 of 5336 answers after 1903 s
+[07:17:28] mistral-nemo:12b: 5000 of 5288 answers after 2048 s
+[07:22:40] mistral-nemo:12b: DONE, 5288 answers, 0 broken, 0 not asked, 2360 s
+[07:22:40] GPU 1: mistral-nemo:12b e7e06d107c6c 9.9 GB 100% GPU 3584 llamacpp 24 hours from now
+[07:24:10] GPU 1: ministral-3:14b is here after 85 s
+[07:24:24] ministral-3:14b: does not think, 4 of 4 first answers are good
+[07:28:51] qwen3.5:9b: 3000 of 5336 answers after 2924 s
+[07:36:04] ministral-3:14b: 1000 of 5288 answers after 714 s
+[07:42:40] qwen3.5:9b: 4000 of 5336 answers after 3753 s
+[07:46:49] ministral-3:14b: 2000 of 5288 answers after 1359 s
+[07:57:42] ministral-3:14b: 3000 of 5288 answers after 2012 s
+[08:00:37] qwen3.5:9b: 5000 of 5336 answers after 4830 s
+[08:08:57] ministral-3:14b: 4000 of 5288 answers after 2687 s
+[08:19:16] ministral-3:14b: 5000 of 5288 answers after 3306 s
+[08:35:41] ministral-3:14b: DONE, 5288 answers, 0 broken, 0 not asked, 4290 s
+[08:35:41] GPU 1: ministral-3:14b 4760c35aeb9d 11 GB 100% GPU 3584 llamacpp 24 hours from now
+[08:36:41] GPU 1: granite4.1:8b is here after 54 s
+[08:36:47] granite4.1:8b: does not think, 4 of 4 first answers are good
+[08:43:59] qwen3.5:9b: DONE, 5336 answers, 0 broken, 0 not asked, 7431 s
+[08:43:59] GPU 0: qwen3.5:9b 56671c2ab938 6.4 GB 100% GPU 3584 llamacpp 24 hours from now
+[08:44:53] granite4.1:8b: 1000 of 5288 answers after 492 s
+[08:45:05] GPU 0: gemma4:e4b is here after 62 s
+[08:45:24] gemma4:e4b: is told not to think, 4 of 4 first answers are good
+[08:49:45] gemma4:e4b: 1000 of 5336 answers after 281 s
+[08:51:56] granite4.1:8b: 2000 of 5288 answers after 916 s
+[08:53:29] gemma4:e4b: 2000 of 5336 answers after 504 s
+[08:56:48] gemma4:e4b: 3000 of 5336 answers after 703 s
+[08:59:03] granite4.1:8b: 3000 of 5288 answers after 1342 s
+[09:00:59] gemma4:e4b: 4000 of 5336 answers after 954 s
+[09:03:58] gemma4:e4b: 5000 of 5336 answers after 1133 s
+[09:06:35] granite4.1:8b: 4000 of 5288 answers after 1795 s
+[09:10:23] gemma4:e4b: DONE, 5336 answers, 0 broken, 0 not asked, 1518 s
+[09:10:24] GPU 0: gemma4:e4b dc35e8d9c606 781 MB 100% GPU 3584 llamacpp 24 hours from now
+[09:10:53] GPU 0: llama3.2:3b is here after 25 s
+[09:10:58] llama3.2:3b: does not think, 4 of 4 first answers are good
+[09:12:53] llama3.2:3b: 1000 of 5288 answers after 120 s
+[09:13:03] granite4.1:8b: 5000 of 5288 answers after 2182 s
+[09:15:25] llama3.2:3b: 2000 of 5288 answers after 272 s
+[09:17:49] llama3.2:3b: 3000 of 5288 answers after 416 s
+[09:19:52] llama3.2:3b: 4000 of 5288 answers after 539 s
+[09:22:21] granite4.1:8b: DONE, 5288 answers, 0 broken, 0 not asked, 2740 s
+[09:22:21] GPU 1: granite4.1:8b 444af1c4b2fe 8.3 GB 100% GPU 3584 llamacpp 24 hours from now
+[09:22:35] llama3.2:3b: 5000 of 5288 answers after 702 s
+[09:23:08] GPU 1: olmo-3:7b-instruct is here after 43 s
+[09:23:56] olmo-3:7b-instruct: does not think, 4 of 4 first answers are good
+[09:26:14] llama3.2:3b: DONE, 5288 answers, 0 broken, 0 not asked, 921 s
+[09:26:14] GPU 0: llama3.2:3b a80c4f17acd5 4.2 GB 100% GPU 3584 llamacpp 24 hours from now
+[09:37:02] olmo-3:7b-instruct: 1000 of 5288 answers after 834 s
+[09:57:23] olmo-3:7b-instruct: 2000 of 5288 answers after 2055 s
+[10:17:56] olmo-3:7b-instruct: 3000 of 5288 answers after 3288 s
+[10:31:06] olmo-3:7b-instruct: 4000 of 5288 answers after 4078 s
+[10:55:28] olmo-3:7b-instruct: 5000 of 5288 answers after 5540 s
+[11:07:17] olmo-3:7b-instruct: DONE, 5288 answers, 0 broken, 0 not asked, 6249 s
+[11:07:18] GPU 1: olmo-3:7b-instruct ea72df8c85d7 11 GB 100% GPU 3584 llamacpp 24 hours from now
