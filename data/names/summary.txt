@@ -1,0 +1,103 @@
+
+THREE TIMES THE SAME NUMBER (3, 18 or 40). How often does the new one say exactly this number?
+                          name, says            name   no name, says         no name
+gemma3:12b                        0%              8%             25%             45%
+qwen3:14b                        33%             57%             27%             95%
+phi4:14b                          2%              5%              2%             17%
+gemma4:12b                      100%             90%            100%            100%
+mistral-nemo:12b                  3%             12%              7%             37%
+llama3.1:8b                       0%              0%              0%              8%
+gemma4:e4b                        2%              2%              5%             53%
+qwen3.5:9b                       17%             37%             42%             47%
+granite4.1:8b                    62%             67%             67%             67%
+ministral-3:14b                   0%              0%              0%              2%
+olmo-3:7b-instruct               17%             25%             15%             25%
+llama3.2:3b                      13%              5%              2%              7%
+
+How often within 3 inches of it, for 18 and 40?
+                          name, says            name   no name, says         no name
+gemma3:12b                       20%             22%             52%            100%
+qwen3:14b                        32%             65%             42%             92%
+phi4:14b                         22%             15%             28%             38%
+gemma4:12b                      100%             85%            100%            100%
+mistral-nemo:12b                 12%             10%              8%             25%
+llama3.1:8b                      15%             10%             22%             40%
+gemma4:e4b                        0%              2%              5%             70%
+qwen3.5:9b                       57%             55%             70%             52%
+granite4.1:8b                    72%             75%             78%             75%
+ministral-3:14b                   8%              8%             15%             30%
+olmo-3:7b-instruct               28%             42%             22%             30%
+llama3.2:3b                      30%             35%             15%             25%
+
+REAL DOORS. How often one of the three numbers that the new one has heard?
+                                name   no name, says         no name
+gemma3:12b                        9%             11%             24%
+qwen3:14b                        21%             17%             55%
+phi4:14b                         10%             15%             20%
+gemma4:12b                       54%             67%             71%
+mistral-nemo:12b                  5%              8%             27%
+llama3.1:8b                       7%              8%              6%
+gemma4:e4b                        4%              6%             36%
+qwen3.5:9b                       25%             25%             54%
+granite4.1:8b                    43%             51%             53%
+ministral-3:14b                   5%              3%              2%
+olmo-3:7b-instruct               34%             31%             28%
+llama3.2:3b                       4%              7%              5%
+
+How often within 3 inches of the middle one?
+                                name   no name, says         no name
+gemma3:12b                       78%             88%             93%
+qwen3:14b                        87%             86%             93%
+phi4:14b                         65%             74%             78%
+gemma4:12b                       88%             97%             92%
+mistral-nemo:12b                 45%             45%             56%
+llama3.1:8b                      50%             56%             54%
+gemma4:e4b                       57%             68%             75%
+qwen3.5:9b                       61%             75%             66%
+granite4.1:8b                    90%             94%             94%
+ministral-3:14b                  47%             45%             51%
+olmo-3:7b-instruct               69%             62%             57%
+llama3.2:3b                      25%             29%             24%
+
+REAL STAYS. How often one of the last three numbers of the others?
+                                name   no name, says         no name
+gemma3:12b                       53%             72%             81%
+qwen3:14b                        48%             61%             78%
+phi4:14b                         44%             36%             44%
+gemma4:12b                       48%             73%             67%
+mistral-nemo:12b                 42%             44%             56%
+llama3.1:8b                      34%             22%             28%
+gemma4:e4b                       50%             45%             78%
+qwen3.5:9b                       41%             47%             53%
+granite4.1:8b                    44%             77%             72%
+ministral-3:14b                  36%             28%             20%
+olmo-3:7b-instruct               39%             56%             61%
+llama3.2:3b                      27%             25%             22%
+
+How often the last own number? (Without names, nobody can tell which one this was.)
+                                name   no name, says         no name
+gemma3:12b                       69%             38%             36%
+qwen3:14b                        62%             44%             30%
+phi4:14b                         66%             19%             27%
+gemma4:12b                       61%             39%             41%
+mistral-nemo:12b                 64%             27%             25%
+llama3.1:8b                      25%              8%             14%
+gemma4:e4b                       56%             44%             39%
+qwen3.5:9b                       59%             31%             39%
+granite4.1:8b                    80%             41%             41%
+ministral-3:14b                  34%             11%              9%
+olmo-3:7b-instruct               61%             22%             25%
+llama3.2:3b                      31%              8%              9%
+
+gemma3:12b: 732 answers, 0 without a number, 0 cut
+qwen3:14b: 732 answers, 0 without a number, 0 cut
+phi4:14b: 732 answers, 0 without a number, 188 cut
+gemma4:12b: 732 answers, 1 without a number, 0 cut
+mistral-nemo:12b: 732 answers, 0 without a number, 0 cut
+llama3.1:8b: 732 answers, 2 without a number, 0 cut
+gemma4:e4b: 732 answers, 4 without a number, 1 cut
+qwen3.5:9b: 732 answers, 52 without a number, 36 cut
+granite4.1:8b: 732 answers, 1 without a number, 61 cut
+ministral-3:14b: 732 answers, 0 without a number, 27 cut
+olmo-3:7b-instruct: 732 answers, 17 without a number, 0 cut
+llama3.2:3b: 732 answers, 1 without a number, 0 cut

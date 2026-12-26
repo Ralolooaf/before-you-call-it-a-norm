@@ -1,0 +1,51 @@
+[00:04:10] 732 questions for each of 12 models
+[00:04:10] Installing Ollama
+[00:06:50] GPU 0: gemma3:12b is here after 123 s
+[00:06:55] GPU 1: qwen3:14b is here after 129 s
+[00:09:34] gemma3:12b: does not think, 4 of 4 first answers are good
+[00:09:39] qwen3:14b: is told not to think, 4 of 4 first answers are good
+[00:16:27] qwen3:14b: DONE, 732 answers, 0 broken, 0 not asked, 572 s
+[00:16:27] GPU 1: qwen3:14b bdbd181c33f2 11 GB 100% GPU 3584 llamacpp 24 hours from now
+[00:17:59] GPU 1: phi4:14b is here after 88 s
+[00:19:47] phi4:14b: does not think, 2 of 4 first answers are good
+[00:23:56] gemma3:12b: DONE, 732 answers, 0 broken, 0 not asked, 1027 s
+[00:23:57] GPU 0: gemma3:12b b92b218582c5 10 GB 100% GPU 3584 llamacpp 24 hours from now
+[00:25:04] GPU 0: gemma4:e4b is here after 63 s
+[00:25:28] gemma4:e4b: is told not to think, 4 of 4 first answers are good
+[00:28:23] gemma4:e4b: DONE, 732 answers, 0 broken, 0 not asked, 199 s
+[00:28:23] GPU 0: gemma4:e4b dc35e8d9c606 781 MB 100% GPU 3584 llamacpp 24 hours from now
+[00:29:28] GPU 0: qwen3.5:9b is here after 61 s
+[00:29:40] qwen3.5:9b: is told not to think, 3 of 4 first answers are good
+[00:35:32] phi4:14b: DONE, 732 answers, 0 broken, 0 not asked, 1053 s
+[00:35:32] GPU 1: phi4:14b ac896e5b8b34 12 GB 100% GPU 3584 llamacpp 24 hours from now
+[00:36:23] GPU 1: granite4.1:8b is here after 47 s
+[00:36:29] granite4.1:8b: does not think, 4 of 4 first answers are good
+[00:41:54] qwen3.5:9b: DONE, 732 answers, 0 broken, 0 not asked, 745 s
+[00:41:54] GPU 0: qwen3.5:9b 56671c2ab938 6.4 GB 100% GPU 3584 llamacpp 24 hours from now
+[00:42:25] granite4.1:8b: DONE, 732 answers, 0 broken, 0 not asked, 362 s
+[00:42:26] GPU 1: granite4.1:8b 444af1c4b2fe 8.3 GB 100% GPU 3584 llamacpp 24 hours from now
+[00:43:54] GPU 0: gemma4:12b is here after 116 s
+[00:44:13] GPU 1: ministral-3:14b is here after 103 s
+[00:44:28] gemma4:12b: is told not to think, 3 of 4 first answers are good
+[00:44:51] ministral-3:14b: does not think, 4 of 4 first answers are good
+[00:54:17] ministral-3:14b: DONE, 732 answers, 0 broken, 0 not asked, 604 s
+[00:54:17] GPU 1: ministral-3:14b 4760c35aeb9d 11 GB 100% GPU 3584 llamacpp 24 hours from now
+[00:55:09] GPU 1: olmo-3:7b-instruct is here after 47 s
+[00:55:57] olmo-3:7b-instruct: does not think, 4 of 4 first answers are good
+[00:58:51] gemma4:12b: DONE, 732 answers, 0 broken, 0 not asked, 897 s
+[00:58:52] GPU 0: gemma4:12b 6114515d63c1 4.2 GB 100% GPU 3584 llamacpp 24 hours from now
+[01:00:02] GPU 0: mistral-nemo:12b is here after 65 s
+[01:00:21] mistral-nemo:12b: does not think, 4 of 4 first answers are good
+[01:05:08] mistral-nemo:12b: DONE, 732 answers, 0 broken, 0 not asked, 306 s
+[01:05:08] GPU 0: mistral-nemo:12b e7e06d107c6c 9.9 GB 100% GPU 3584 llamacpp 24 hours from now
+[01:06:03] GPU 0: llama3.1:8b is here after 51 s
+[01:06:10] llama3.1:8b: does not think, 4 of 4 first answers are good
+[01:09:20] llama3.1:8b: DONE, 732 answers, 0 broken, 0 not asked, 197 s
+[01:09:21] GPU 0: llama3.1:8b 46e0c10c039e 7.2 GB 100% GPU 3584 llamacpp 24 hours from now
+[01:09:51] olmo-3:7b-instruct: DONE, 732 answers, 0 broken, 0 not asked, 882 s
+[01:09:51] GPU 1: olmo-3:7b-instruct ea72df8c85d7 11 GB 100% GPU 3584 llamacpp 24 hours from now
+[01:09:57] GPU 0: llama3.2:3b is here after 32 s
+[01:10:03] llama3.2:3b: does not think, 4 of 4 first answers are good
+[01:11:43] llama3.2:3b: DONE, 732 answers, 0 broken, 0 not asked, 106 s
+[01:11:43] GPU 0: llama3.2:3b a80c4f17acd5 4.2 GB 100% GPU 3584 llamacpp 24 hours from now
+[01:11:47] ALL DONE after 68 minutes: /kaggle/working/names.zip
